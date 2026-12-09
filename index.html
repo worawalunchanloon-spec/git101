@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>"Web"</title>
+    <!-- เชื่อมต่อไฟล์ตกแต่ง CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- แบนเนอร์ใหญ่ด้านบนสุดของเว็บ -->
+    <header class="top-banner">
+        <h2>    WeLcOmE 🐢</h2>
+    </header>
+
+    <!-- กล่องการ์ดตรงกลางหน้าจอ -->
+    <div class="card">
+        <!-- รูปโปรไฟล์ -->
+        <img src="https://api.dicebear.com/11.x/sprouts/svg?seed=Elio" alt="รูปโปรไฟล์" class="avatar">
+        
+        <h1>"เต่า"</h1>
+        <p class="role">เบบี๋เว็บวี้</p>
+        <p class="bio">กุ๊กกู๊</p>
+
+        <!-- ปุ่มกดโต้ตอบ -->
+        <div class="button-group">
+            <button id="sayHiBtn" class="btn primary">ทักทายฉัน</button>
+            <button id="themeBtn" class="btn secondary">🌙 โหมดมืด</button>
+        </div>
+
+        <!-- พื้นที่สำหรับแสดงข้อความเมื่อกดปุ่มทักทาย -->
+        <p id="greetingText" class="greeting"></p>
+    </div>
+
+    <!-- เชื่อมต่อไฟล์ควบคุมการทำงาน JS -->
+    <script src="script.js"></script>
+</body>
+</html>
